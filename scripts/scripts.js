@@ -8,15 +8,20 @@ const translations = {
         roleLabel: "Stanowisko:",
         periodLabel: "Okres:",
         descriptionLabel: "Opis:",
+        projectsLabel: "Projekty:",
         ewlRole: "Automation Tester",
         ewlPeriod: "gru 2024 – lis 2025",
-        ewlDesc: "Projektowanie (aplikacja webowa i zapytania API):",
+        ewlDesc: "Projektowanie testów automatycznych (aplikacja webowa i zapytania API):",
+        ewlProject: "Platforma webowa, wspomagająca proces rekrutacji, planowania podróży i zapewniania podstawowego zapotrzenia dla cudzoziemców.",
         capMidRole: "Test Automation Engineer",
         capMidPeriod: "sty 2023 - lis 2024",
-        capMidDesc: "Projektowanie (aplikacje webowe i mobilne):",
+        capMidDesc: "Projektowanie testów automatycznych (aplikacje webowe i mobilne):",
+        hcCapMidProject: "Aplikacja mobilna (iOS, Android) w sektorze HealthCare dla pacjentów i lekarzy.",
+        financeCapMidProject: "Testowanie zapytań REST API dla sektora Finance.",
         capJuniorRole: "Junior Automation Engineer",
         capJuniorPeriod: "sty 2022 - gru 2022",
-        capJuniorDesc: "Projektowanie (aplikacja webowa):",
+        capJuniorDesc: "Projektowanie testów automatycznych (aplikacja webowa):",
+        financeCapJuniorProject: "Aplikacja webowa w sektorze Finance, służąca do zarządzania finansami i tokenami.",
         capInternRole: "Staż - QA/Test Automation",
         capInternPeriod: "lis 2021 – gru 2021",
         capInternDesc: "Staż - nauka w praktyce technologii SQL, C#, Selenium i Specflow.",
@@ -36,15 +41,20 @@ const translations = {
         roleLabel: "Role:",
         periodLabel: "Period:",
         descriptionLabel: "Description:",
+        projectsLabel: "Projects:",
         ewlRole: "Automation Tester",
         ewlPeriod: "dec 2024 – nov 2025",
-        ewlDesc: "Developing (web application and API requests):",
+        ewlDesc: "Test Automation development (web application and API requests):",
+        ewlProject: "A web platform supporting the recruitment process, travel planning, and providing basic supplies for foreigners.",
         capMidRole: "Test Automation Engineer",
         capMidPeriod: "jan 2023 - nov 2024",
-        capMidDesc: "Developing (web and mobile application):",
+        capMidDesc: "Test Automation development (web and mobile application):",
+        hcCapMidProject: "Mobile application (iOS, Android) in the HealthCare sector for patients and doctors.",
+        financeCapMidProject: "Testing REST API queries for the Finance sector.",
         capJuniorRole: "Junior Automation Engineer",
         capJuniorPeriod: "jan 2022 - dec 2022",
-        capJuniorDesc: "Developing (web application):",
+        capJuniorDesc: "Test Automation development(web application):",
+        financeCapJuniorProject: "A web application in the Finance sector, used for managing finances and tokens.",
         capInternRole: "Internship - QA/Test Automation",
         capInternPeriod: "nov 2021 – dec 2021",
         capInternDesc: "Internship - practical learning of SQL, C#, Selenium, and Specflow technologies.",
@@ -86,15 +96,20 @@ function setValues(first) {
     changeTextByClassName("roleLabel", t.roleLabel);
     changeTextByClassName("periodLabel", t.periodLabel);
     changeTextByClassName("descriptionLabel", t.descriptionLabel);
+    changeTextByClassName("projectsLabel", t.projectsLabel);
     document.getElementById("ewlRole").textContent = t.ewlRole;
     document.getElementById("ewlPeriod").textContent = t.ewlPeriod;
     document.getElementById("ewlDesc").textContent = t.ewlDesc;
+    document.getElementById("ewlProject").textContent = t.ewlProject;
     document.getElementById("capMidRole").textContent = t.capMidRole;
     document.getElementById("capMidPeriod").textContent = t.capMidPeriod;
     document.getElementById("capMidDesc").textContent = t.capMidDesc;
+    changeTextByClassName("hcCapMidProject", t.hcCapMidProject);
+    changeTextByClassName("financeCapMidProject", t.financeCapMidProject);
     document.getElementById("capJuniorRole").textContent = t.capJuniorRole;
     document.getElementById("capJuniorPeriod").textContent = t.capJuniorPeriod;
     document.getElementById("capJuniorDesc").textContent = t.capJuniorDesc;
+    changeTextByClassName("financeCapJuniorProject", t.financeCapJuniorProject);
     document.getElementById("capInternRole").textContent = t.capInternRole;
     document.getElementById("capInternPeriod").textContent = t.capInternPeriod;
     document.getElementById("capInternDesc").textContent = t.capInternDesc;
