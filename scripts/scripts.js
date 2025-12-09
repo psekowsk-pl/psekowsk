@@ -104,12 +104,12 @@ function setValues(first) {
     document.getElementById("capMidRole").textContent = t.capMidRole;
     document.getElementById("capMidPeriod").textContent = t.capMidPeriod;
     document.getElementById("capMidDesc").textContent = t.capMidDesc;
-    changeTextByClassName("hcCapMidProject", t.hcCapMidProject);
-    changeTextByClassName("financeCapMidProject", t.financeCapMidProject);
+    document.getElementById("hcCapMidProject").textContent = t.hcCapMidProject;
+    document.getElementById("financeCapMidProject").textContent = t.financeCapMidProject;
     document.getElementById("capJuniorRole").textContent = t.capJuniorRole;
     document.getElementById("capJuniorPeriod").textContent = t.capJuniorPeriod;
     document.getElementById("capJuniorDesc").textContent = t.capJuniorDesc;
-    changeTextByClassName("financeCapJuniorProject", t.financeCapJuniorProject);
+    document.getElementById("financeCapJuniorProject").textContent = t.financeCapJuniorProject;
     document.getElementById("capInternRole").textContent = t.capInternRole;
     document.getElementById("capInternPeriod").textContent = t.capInternPeriod;
     document.getElementById("capInternDesc").textContent = t.capInternDesc;
