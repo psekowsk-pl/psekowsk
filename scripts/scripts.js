@@ -25,6 +25,10 @@ const translations = {
         capInternRole: "Staż - QA/Test Automation",
         capInternPeriod: "lis 2021 – gru 2021",
         capInternDesc: "Staż - nauka w praktyce technologii SQL, C#, Selenium i Specflow.",
+        certificates: "Certyfikaty",
+        istqb: "Certyfikat ISTQB FOUNDATION LEVEL – SEDACO Wojciech Pająk",
+        tosca: "TRICENTIS TOSCA FUNDAMENTALS: AS1 i AS2 – Capgemini",
+        az900: "MICROSOFT CERTIFIED AZURE FUNDAMENTALS (AZ-900)",
         e2eTest: "testów E2E",
         smokeTest: "Smoke testów",
         unitTest: "testów jednostkowych",
@@ -58,6 +62,10 @@ const translations = {
         capInternRole: "Internship - QA/Test Automation",
         capInternPeriod: "nov 2021 – dec 2021",
         capInternDesc: "Internship - practical learning of SQL, C#, Selenium, and Specflow technologies.",
+        certificates: "Certificates",
+        istqb: "ISTQB FOUNDATION LEVEL Certificate – SEDACO Wojciech Pająk",
+        tosca: "TRICENTIS TOSCA FUNDAMENTALS: AS1 i AS2 – Capgemini",
+        az900: "MICROSOFT CERTIFIED AZURE FUNDAMENTALS (AZ-900)",
         e2eTest: "E2E tests",
         smokeTest: "Smoke tests",
         unitTest: "Unit tests",
@@ -69,22 +77,16 @@ const translations = {
 
 let currentLang = "pl";
 let langToggle;
-let isFirst = true;
 
 document.addEventListener("DOMContentLoaded", () => {
-    setValues(isFirst);
     langToggle = document.getElementById("lang-toggle");
     langToggle.addEventListener("click", () => {setValues()});
+    setValues();
 });
 
-function setValues(first) {
-    if (first) {
-        first = false;
-    }
-    else {
-        currentLang = currentLang === "pl" ? "en" : "pl";
-        langToggle.textContent = currentLang === "pl" ? "EN" : "PL";
-    }
+function setValues() {
+    currentLang = currentLang === "pl" ? "en" : "pl";
+    langToggle.textContent = currentLang === "pl" ? "POLSKI" : "ENGLISH";
 
     const t = translations[currentLang];
 
@@ -113,6 +115,10 @@ function setValues(first) {
     document.getElementById("capInternRole").textContent = t.capInternRole;
     document.getElementById("capInternPeriod").textContent = t.capInternPeriod;
     document.getElementById("capInternDesc").textContent = t.capInternDesc;
+    document.getElementById("certificates").textContent = t.certificates;
+    document.getElementById("istqb").textContent = t.istqb;
+    document.getElementById("tosca").textContent = t.tosca;
+    document.getElementById("az900").textContent = t.az900;
     changeTextByClassName("e2eTest", t.e2eTest);
     changeTextByClassName("smokeTest", t.smokeTest);
     changeTextByClassName("unitTest", t.unitTest);
