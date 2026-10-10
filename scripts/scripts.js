@@ -9,6 +9,9 @@ const translations = {
         periodLabel: "Okres:",
         descriptionLabel: "Opis:",
         projectsLabel: "Projekty:",
+        capSeniorRole: "Senior Test Automation Engineer",
+        capSeniorPeriod: "lut 2026 - teraz",
+        capSeniorDesc: "Projektowanie testów automatycznych (aplikacje webowe i mobilne):",
         ewlRole: "Automation Tester",
         ewlPeriod: "gru 2024 – lis 2025",
         ewlDesc: "Projektowanie testów automatycznych (aplikacja webowa i zapytania API):",
@@ -46,6 +49,9 @@ const translations = {
         periodLabel: "Period:",
         descriptionLabel: "Description:",
         projectsLabel: "Projects:",
+        capSeniorRole: "Senior Test Automation Engineer",
+        capSeniorPeriod: "feb 2026 - now",
+        capSeniorDesc: "Test Automation development (web and mobile application):",
         ewlRole: "Automation Tester",
         ewlPeriod: "dec 2024 – nov 2025",
         ewlDesc: "Test Automation development (web application and API requests):",
@@ -99,6 +105,9 @@ function setValues() {
     changeTextByClassName("periodLabel", t.periodLabel);
     changeTextByClassName("descriptionLabel", t.descriptionLabel);
     changeTextByClassName("projectsLabel", t.projectsLabel);
+    document.getElementById("capSeniorRole").textContent = t.capSeniorRole;
+    document.getElementById("capSeniorPeriod").textContent = t.capSeniorPeriod;
+    document.getElementById("capSeniorDesc").textContent = t.capSeniorDesc;
     document.getElementById("ewlRole").textContent = t.ewlRole;
     document.getElementById("ewlPeriod").textContent = t.ewlPeriod;
     document.getElementById("ewlDesc").textContent = t.ewlDesc;

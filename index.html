@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="pl">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/styles.css">
-  <script src="scripts/scripts.js"></script> 
+  <script src="scripts/scripts.js"></script>
   <title>Piotr Sękowski — Portfolio</title>
 </head>
+
 <body>
   <header>
     <img src="images/profilowe.jpg" alt="Moje zdjęcie" class="profile-photo">
-    <button class="lang-toggle" id="lang-toggle">ENGLISH</button>    
+    <button class="lang-toggle" id="lang-toggle">ENGLISH</button>
     <h1>Piotr Sękowski</h1>
     <p id="headDescription"></p>
     <div class="socials">
@@ -30,6 +32,40 @@
   <main>
     <section>
       <h2 id="expHeading">Doświadczenie</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Capgemini</h3>
+            <p><strong class="roleLabel"></strong> <span id="capSeniorRole"></span></p>
+            <p><strong class="periodLabel"></strong> <span id="capSeniorPeriod"></span></p>
+            <p><strong class="descriptionLabel"></strong> <span id="capSeniorDesc"></span></p>
+            <ul>
+              <li class="e2eTest"></li>
+              <li class="smokeTest"> </li>
+              <li class="unitTest"></li>
+              <li class="integrationTest"></li>
+              <li class="negativeTest"></li>
+              <li class="performanceTest"></li>
+            </ul>
+            <div class="tech-list">
+              <div class="tech-item">C#</div>
+              <div class="tech-item">Selenium</div>
+              <div class="tech-item">xUnit</div>
+              <div class="tech-item">Cucumber</div>
+              <div class="tech-item">SpecFlow</div>
+              <div class="tech-item">Reqnroll</div>
+              <div class="tech-item">SQL</div>
+              <div class="tech-item">Swagger</div>
+              <div class="tech-item">Postman</div>
+              <div class="tech-item">REST API</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr>
 
       <div class="timeline">
         <div class="timeline-item">
@@ -100,6 +136,7 @@
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
+            <h3>Capgemini</h3>
             <p><strong class="roleLabel"></strong> <span id="capJuniorRole"></span></p>
             <p><strong class="periodLabel"></strong> <span id="capJuniorPeriod"></span></p>
             <p><strong class="descriptionLabel"></strong> <span id="capJuniorDesc"></span></p>
@@ -125,6 +162,7 @@
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
+            <h3>Capgemini</h3>
             <p><strong class="roleLabel"></strong> <span id="capInternRole"></span></p>
             <p><strong class="periodLabel"></strong> <span id="capInternPeriod"></span></p>
             <p><strong class="descriptionLabel"></strong> <span id="capInternDesc"></span></p>
@@ -186,7 +224,8 @@
   </main>
 
   <footer>
-    &copy; 2025 - Piotr Sękowski
+    &copy; 2026 - Piotr Sękowski
   </footer>
 </body>
+
 </html>
